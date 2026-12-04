@@ -206,7 +206,7 @@ class Database:
             stop = size + stop
         if stop < 0 or start > stop:
             return []
-        return items[start:stop + 1]
+        return items[start : stop + 1]
 
     def lpop(self, key):
         entry = self._typed_entry(key, "list")

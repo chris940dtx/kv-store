@@ -1,10 +1,12 @@
 import os
 
+
 def append_record(record, path="data.db"):
     with open(path, "a", encoding="utf-8", newline="\n") as file:
         file.write(record.rstrip("\n") + "\n")
         file.flush()
         os.fsync(file.fileno())
+
 
 def read_records(path="data.db"):
     records = []

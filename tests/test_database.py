@@ -97,7 +97,9 @@ class DatabaseTests(unittest.TestCase):
             cwd=self.temp.name,
             check=True,
         )
-        self.assertEqual(result.stdout.splitlines(), ["OK", "1", "1", "nil", "a", "END", ""])
+        self.assertEqual(
+            result.stdout.splitlines(), ["OK", "1", "1", "nil", "a", "END", ""]
+        )
 
 
 if __name__ == "__main__":
